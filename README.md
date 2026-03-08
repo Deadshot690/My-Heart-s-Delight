@@ -91,8 +91,4 @@ Contributions are welcome! To contribute:
 
 Please follow the existing code style and conventions. For major changes, open an issue first to discuss your ideas.
 
-## License
-
-No license file was found in the repository. Please add a LICENSE file to specify the terms of use. If you intend this project to be open source, consider using an OSI-approved license such as MIT, Apache 2.0, or GPL.
-
 ---
